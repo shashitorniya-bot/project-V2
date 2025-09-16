@@ -1,0 +1,21 @@
+[
+    {
+        "order_id": 1,
+        "items": [
+            {
+                "name": "Sofa",
+                "quantity": 1,
+                "price": 250.0,
+                "subtotal": 250.0
+            }
+        ],
+        "total": 250.0,
+        "date": "2025-09-11 03:23:15",
+        "address": "test address",
+        "payment_method": "Cash on Delivery",
+        "payment_details": {
+            "method": "Cash on Delivery"
+        },
+        "is_unbox": false
+    }
+]

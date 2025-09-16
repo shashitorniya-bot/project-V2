@@ -1,0 +1,191 @@
+[
+    {
+        "id": 1,
+        "name": "Laptop",
+        "price": 1000,
+        "category": "Electronics",
+        "image": "assets/ele.png",
+        "reviews": [],
+        "unbox_available": true
+    },
+    {
+        "id": 2,
+        "name": "Sofa",
+        "price": 250,
+        "category": "Home & Furniture",
+        "image": "assets/sofa.png",
+        "reviews": [],
+        "unbox_available": false
+    },
+    {
+        "id": 3,
+        "name": "Shirt",
+        "price": 20,
+        "category": "Fashion",
+        "image": "assets/shirt.png",
+        "reviews": [],
+        "unbox_available": false
+    },
+    {
+        "id": 4,
+        "name": "Headphones",
+        "price": 70,
+        "category": "Smart Gadgets",
+        "image": "assets/headphones.png",
+        "reviews": [],
+        "unbox_available": true
+    },
+    {
+        "id": 5,
+        "name": "Table",
+        "price": 120,
+        "category": "Home & Furniture",
+        "image": "assets/table.png",
+        "reviews": [],
+        "unbox_available": false
+    },
+    {
+        "id": 6,
+        "name": "Sunscreen",
+        "price": 600,
+        "category": "Beauty & personal care",
+        "image": "assets/Beauty Products.png",
+        "reviews": [],
+        "unbox_available": false
+    },
+    {
+        "id": 7,
+        "name": "electric brush",
+        "price": 800,
+        "category": "Electronics",
+        "image": "assets/electric brush.png",
+        "reviews": [],
+        "unbox_available": false
+    },
+    {
+        "id": 8,
+        "name": "Hair dryer",
+        "price": 1400,
+        "category": "Electronics",
+        "image": "assets/Hair dryer.png",
+        "reviews": [],
+        "unbox_available": false
+    },
+    {
+        "id": 9,
+        "name": "Smart watch",
+        "price": 1800,
+        "category": "Smart Gadgets",
+        "image": "assets/Smart watch.png",
+        "reviews": [],
+        "unbox_available": true
+    },
+    {
+        "id": 10,
+        "name": "Ear buds",
+        "price": 800,
+        "category": "Smart Gadgets",
+        "image": "assets/ear buds.png",
+        "reviews": [],
+        "unbox_available": false
+    },
+    {
+        "id": 11,
+        "name": "speaker",
+        "price": 1000,
+        "category": "Smart Gadgets",
+        "image": "assets/speaker.png",
+        "reviews": [],
+        "unbox_available": false
+    },
+    {
+        "id": 12,
+        "name": "sunglass",
+        "price": 500,
+        "category": "Fashion",
+        "image": "assets/sunglass.png",
+        "reviews": [],
+        "unbox_available": false
+    },
+    {
+        "id": 13,
+        "name": "casio watch",
+        "price": 1500,
+        "category": "Fashion",
+        "image": "assets/casio watch.png",
+        "reviews": [],
+        "unbox_available": false
+    },
+    {
+        "id": 14,
+        "name": "Wallet",
+        "price": 500,
+        "category": "Fashion",
+        "image": "assets/Wallet.png",
+        "reviews": [],
+        "unbox_available": false
+    },
+    {
+        "id": 15,
+        "name": "cookwell",
+        "price": 800,
+        "category": "Home & Furniture",
+        "image": "assets/cookwell.png",
+        "reviews": [],
+        "unbox_available": true
+    },
+    {
+        "id": 16,
+        "name": "Home decor",
+        "price": 500,
+        "category": "Home & Furniture",
+        "image": "assets/Decor.png",
+        "reviews": [],
+        "unbox_available": false
+    },
+    {
+        "id": 17,
+        "name": "Book shelf",
+        "price": 789,
+        "category": "Home & Furniture",
+        "image": "assets/bookshelf.png",
+        "reviews": [],
+        "unbox_available": false
+    },
+    {
+        "id": 18,
+        "name": "Lipstick",
+        "price": 350,
+        "category": "Beauty & personal care",
+        "image": "assets/lipstick.png",
+        "reviews": [],
+        "unbox_available": false
+    },
+    {
+        "id": 19,
+        "name": "Beard oil",
+        "price": 1350,
+        "category": "Beauty & personal care",
+        "image": "assets/beard oil.png",
+        "reviews": [],
+        "unbox_available": false
+    },
+    {
+        "id": 20,
+        "name": "Perfume",
+        "price": 1350,
+        "category": "Beauty & personal care",
+        "image": "assets/perfume.png",
+        "reviews": [],
+        "unbox_available": false
+    },
+    {
+        "id": 21,
+        "name": "Mobile",
+        "price": 11350,
+        "category": "Electronics",
+        "image": "assets/mobile.png",
+        "reviews": [],
+        "unbox_available": false
+    }
+]

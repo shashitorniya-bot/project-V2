@@ -1,0 +1,38 @@
+{
+    "anshita@gmail.com": {
+        "hashed_password": "e5254516adaef6667ec13029a25f4b89f5d51156b359a32f4445272ee86c2be0",
+        "name": "anshita bagdi"
+    },
+    "arun.lal@yash.com": {
+        "hashed_password": "2c870bae088b9121401d7aad419a14e80052fd1e5866e570c54ae48fad265870",
+        "name": "arun sir"
+    },
+    "mehta@gmail.com": {
+        "hashed_password": "9d1c2db0a30d34a113ddc30c1b0dec15706eed7a713186d7ae1d5fe8b86d41e8",
+        "name": "tarak mehta"
+    },
+    "rahul@gmail.com": {
+        "hashed_password": "5c6551e24bfb8c3a542db4e4d1bf4906288b558766e29233cf18ea022499060d",
+        "name": "rahul mehar"
+    },
+    "shashitorniya@gmail.com": {
+        "hashed_password": "d35fe7e6fa9208880ed3ba4b10bf1550b9b0978ab28c493160454db337484fe5",
+        "name": "shashi torniya"
+    },
+    "test@example.com": {
+        "hashed_password": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+        "name": "Test User"
+    },
+    "ved@gmail.com": {
+        "hashed_password": "12eb692befbcf51be7ec63d834e55b3ec1ceafe7fb9d1b5874d19c9da7ca5b9c",
+        "name": "ved pawnikar"
+    },
+    "yashkhatri@gmail.com": {
+        "hashed_password": "0194f6468e82f20373563e2d43bb9a64ae7759ea567ee5df3decc720dc38746d",
+        "name": "yash khatri"
+    },
+    "testrun@gmail.com": {
+        "hashed_password": "1a9866b690ff9d61f3e300189ad08e67aea6124fe810ae0f50af87ee187e948d",
+        "name": "test run"
+    }
+}
